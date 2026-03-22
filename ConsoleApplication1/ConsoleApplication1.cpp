@@ -1,13 +1,12 @@
 // ConsoleApplication1.cpp : Defines the entry point for the console application.
 //
 
-#include "stdafx.h"
 
 
 int main()
 {
-	extern void Ex2_01();
-	Ex2_01();
+	extern void Ex3_05();
+	Ex3_05();
     return 0;
 }
 

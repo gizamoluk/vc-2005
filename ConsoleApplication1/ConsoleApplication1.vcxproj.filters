@@ -16,25 +16,20 @@
     <Filter Include="ch2">
       <UniqueIdentifier>{eb1d70b7-1cc6-4e0e-b29a-0594497f55bc}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ch3">
+      <UniqueIdentifier>{c305d65a-04a4-4264-8300-706bcd805f81}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <Text Include="ReadMe.txt" />
     <Text Include="ch2\ReadMe.txt">
       <Filter>ch2</Filter>
     </Text>
+    <Text Include="ch3\ReadMe.txt">
+      <Filter>ch3</Filter>
+    </Text>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="stdafx.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="targetver.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="stdafx.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="ConsoleApplication1.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -45,6 +40,42 @@
       <Filter>ch2</Filter>
     </ClCompile>
     <ClCompile Include="Ex2_02.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch3\Ex3_01.cpp">
+      <Filter>ch3</Filter>
+    </ClCompile>
+    <ClCompile Include="ch3\Ex3_02.cpp">
+      <Filter>ch3</Filter>
+    </ClCompile>
+    <ClCompile Include="ch3\Ex3_03.cpp">
+      <Filter>ch3</Filter>
+    </ClCompile>
+    <ClCompile Include="ch3\Ex3_04.cpp">
+      <Filter>ch3</Filter>
+    </ClCompile>
+    <ClCompile Include="ch3\Ex3_05.cpp">
+      <Filter>ch3</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_03.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_04.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_05.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_06.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_08.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_10.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_11.cpp">
       <Filter>ch2</Filter>
     </ClCompile>
   </ItemGroup>
