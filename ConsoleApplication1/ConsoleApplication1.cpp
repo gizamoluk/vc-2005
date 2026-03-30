@@ -5,8 +5,8 @@
 
 int main()
 {
-	extern void Ex3_05();
-	Ex3_05();
+	extern void Ex4_01();
+	Ex4_01();
     return 0;
 }
 

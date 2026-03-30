@@ -19,6 +19,9 @@
     <Filter Include="ch3">
       <UniqueIdentifier>{c305d65a-04a4-4264-8300-706bcd805f81}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ch4">
+      <UniqueIdentifier>{9999539e-a5fc-4ba9-89ff-64287f3d5323}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <Text Include="ReadMe.txt" />
@@ -27,6 +30,9 @@
     </Text>
     <Text Include="ch3\ReadMe.txt">
       <Filter>ch3</Filter>
+    </Text>
+    <Text Include="ch4\Readme.txt">
+      <Filter>ch4</Filter>
     </Text>
   </ItemGroup>
   <ItemGroup>
@@ -37,9 +43,6 @@
       <Filter>ch2</Filter>
     </ClCompile>
     <ClCompile Include="ch2\Ex2_01.cpp">
-      <Filter>ch2</Filter>
-    </ClCompile>
-    <ClCompile Include="Ex2_02.cpp">
       <Filter>ch2</Filter>
     </ClCompile>
     <ClCompile Include="ch3\Ex3_01.cpp">
@@ -77,6 +80,15 @@
     </ClCompile>
     <ClCompile Include="ch2\Ex2_11.cpp">
       <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch2\Ex2_02.cpp">
+      <Filter>ch2</Filter>
+    </ClCompile>
+    <ClCompile Include="ch3\Ex3_13.cpp">
+      <Filter>ch3</Filter>
+    </ClCompile>
+    <ClCompile Include="ch4\Ex4_01.cpp">
+      <Filter>ch4</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
