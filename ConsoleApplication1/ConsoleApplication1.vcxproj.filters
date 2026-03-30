@@ -90,5 +90,11 @@
     <ClCompile Include="ch4\Ex4_01.cpp">
       <Filter>ch4</Filter>
     </ClCompile>
+    <ClCompile Include="ch4\Ex4_02.cpp">
+      <Filter>ch4</Filter>
+    </ClCompile>
+    <ClCompile Include="ch4\Ex4_03.cpp">
+      <Filter>ch4</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
